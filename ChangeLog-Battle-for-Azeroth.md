@@ -1,6 +1,10 @@
+**v3 (12.24.19)**
+
+    Various performance improvements
+
 **v2 (12.14.19)**
 
-    Add  oUF element for other addons
+    Add oUF element for other addons
     Add support for ElvUI nameplate
 
 **v1 (12.09.19)**
