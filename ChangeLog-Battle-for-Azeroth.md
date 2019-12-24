@@ -1,14 +1,14 @@
-v2 (12.14.19)
+**v2 (12.14.19)**
 
     Add  oUF element for other addons
     Add support for ElvUI nameplate
 
-v1 (12.09.19)
+**v1 (12.09.19)**
 
     Add a toggle to show target frame
     Add Russian translation
     Fix timer shows wrong/empty result
 
-v0 (11.24.19)
+**v0 (11.24.19)**
 
     Initial release
