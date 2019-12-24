@@ -1,0 +1,1 @@
+* [BfA (8.x)](https://github.com/Rubgrsch/DeathTimer/wiki/ChangeLog-Battle-for-Azeroth)
