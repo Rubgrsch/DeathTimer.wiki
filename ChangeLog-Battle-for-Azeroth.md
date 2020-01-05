@@ -1,3 +1,8 @@
+**v4 (01.06.20)**
+
+    Various accuracy improvements
+    Remove healthmax event from ouf module
+
 **v3 (12.24.19)**
 
     Various performance improvements
