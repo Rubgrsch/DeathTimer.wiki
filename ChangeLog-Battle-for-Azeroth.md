@@ -1,3 +1,7 @@
+**v5 (01.22.20)**
+
+    Improve deathtime accuracy when at the beginning of the fight
+
 **v4 (01.06.20)**
 
     Various accuracy improvements
